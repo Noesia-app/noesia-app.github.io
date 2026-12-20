@@ -1,0 +1,8 @@
+{
+  "client_id": "https://noesia-app.github.io/oauth-cimd.json",
+  "client_name": "NoesIa",
+  "redirect_uris": ["https://noesia-app.github.io/", "http://localhost/"],
+  "token_endpoint_auth_method": "none",
+  "logo_uri": "https://noesia-app.github.io/icon-192.png",
+  "client_uri": "https://noesia-app.github.io/"
+}
