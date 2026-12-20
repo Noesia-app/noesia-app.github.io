@@ -1,7 +1,7 @@
 {
-  "name": "Noesia — Ta garde-robe a déjà la réponse",
+  "name": "Noesia — Ton dressing a déjà la réponse",
   "short_name": "Noesia",
-  "description": "Ta tenue du jour en quelques secondes, tirée de ta propre garde-robe, selon la météo, ta journée et ton humeur.",
+  "description": "Ta tenue du jour en quelques secondes, tirée de ton propre dressing, selon la météo, ta journée et ton humeur.",
   "lang": "fr",
   "start_url": "./",
   "scope": "./",
